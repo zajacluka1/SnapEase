@@ -9,7 +9,7 @@ using System.Windows.Media.Effects;
 using System.Windows.Media.Animation;
 using System.Windows.Threading;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 internal sealed partial class MainWindow
 {
