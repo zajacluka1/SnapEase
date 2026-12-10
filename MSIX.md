@@ -4,7 +4,7 @@ The application is a WPF desktop app. The `Packaging/SnapEase.Package.wapproj` p
 
 ## Automated build
 
-The **MSIX** GitHub Actions workflow runs on pushes, pull requests, and manual dispatch. It restores the self-contained `win-x64` app, produces a Store Upload package, verifies the `.msixupload` output, and keeps it as a 14-day Actions artifact.
+The **MSIX** GitHub Actions workflow runs on pushes, pull requests, and manual dispatch. It restores the self-contained `win-x64` app, produces a MSIX upload package, verifies the `.msixupload` output, and keeps it as a 14-day Actions artifact.
 
 Push and pull-request builds use a deliberately temporary CI identity (`org.zajacluka1.SnapEase.CI`, publisher `CN=GitHub Actions CI`). That artifact is for packaging validation only. It is not a distributable package and must not be submitted to Partner Center.
 
@@ -15,7 +15,7 @@ Push and pull-request builds use a deliberately temporary CI identity (`org.zaja
 3. In GitHub, open **Actions → MSIX → Run workflow** and enter all three values in the workflow inputs. Leave all three empty only when you want the CI-only validation identity.
 4. Download the `snapease-store-candidate-...` artifact and upload its `.msixupload` file to the matching Partner Center app submission.
 
-The workflow intentionally sets `AppxPackageSigningEnabled=false` and uses `StoreUpload`. Microsoft signs MSIX packages during Store certification; a private sideloading certificate is not needed for this Store-upload path. The CI identity is not interchangeable with the Partner Center identity.
+The workflow intentionally sets `AppxPackageSigningEnabled=false` and uses `CI`. Microsoft signs MSIX packages during Store certification; a private sideloading certificate is not needed for this Store-upload path. The CI identity is not interchangeable with the Partner Center identity.
 
 ## Local build
 
@@ -23,7 +23,7 @@ On a Windows machine with Visual Studio's **MSIX Packaging Tools** component and
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\check.ps1 -Checks self-test
-msbuild Packaging\SnapEase.Package.wapproj /m /restore /p:Platform=x64 /p:Configuration=Release /p:UapAppxPackageBuildMode=StoreUpload /p:AppxBundle=Never /p:AppxPackageSigningEnabled=false /p:GenerateAppInstallerFile=false
+msbuild Packaging\SnapEase.Package.wapproj /m /restore /p:Platform=x64 /p:Configuration=Release /p:UapAppxPackageBuildMode=CI /p:AppxBundle=Never /p:AppxPackageSigningEnabled=false /p:GenerateAppInstallerFile=false
 ```
 
 The generated package files are written to `Packaging/AppPackages`. The app's package manifest and logo assets are generated/configured by the packaging workflow and icon builder. For direct sideload distribution, use a separate signing certificate and a separately configured sideload workflow; this Store workflow does not sign packages for direct distribution.
