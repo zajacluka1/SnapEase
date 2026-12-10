@@ -3,7 +3,7 @@ using System.ComponentModel;
 using System.Runtime.InteropServices;
 using System.Threading;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 // Exists only during capture, including the delay before the overlay appears.
 internal sealed class CaptureCancellation : IDisposable
