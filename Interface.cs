@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using System.Windows.Threading;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 internal sealed partial class MainWindow
 {
