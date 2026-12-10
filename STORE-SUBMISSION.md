@@ -161,7 +161,7 @@ Trailers and extra promotional artwork are optional; leave them out if genuine p
 
 For a first release, recommended: **Don't publish this submission until I select Publish now**. This places publication on hold after certification so the result can be reviewed and the release can be coordinated. After certification passes and the listing is checked, select Publish now when ready.
 
-If immediate publication after successful certification is intended, choose the automatic publishing option instead.
+If immediate publication after successful certification is intended, choose the automatic publishing option instead. To schedule a release date, choose Start publishing this submission on and specify a date and time at least 24 hours in the future. Microsoft notes that certification or publishing delays can make the actual Store availability later than the selected time.
 
 ### Notes for certification
 
