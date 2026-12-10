@@ -42,19 +42,19 @@ These values were read from Packaging/Set-StoreIdentity.ps1 and Packaging/Packag
 
 **Website:** Leave blank unless a public SnapEase website exists.
 
-**Support contact:** Enter a monitored support email address or public support URL before submitting. Required action: replace this instruction with the real support contact. Do not submit a placeholder.
+**Support contact:** This field is optional for a non-Xbox Windows app but recommended. If available, enter a monitored support email address or public support URL. Do not submit a placeholder. Microsoft does not provide app-specific support to customers.
 
 ### Product declarations
 
 | Declaration | Recommended setting | Reason |
 |---|---|---|
-| Purchases outside Microsoft Store commerce | No / unchecked | SnapEase has no purchases or in-app commerce. |
+| Purchases outside Microsoft Store commerce | Yes / checked | SnapEase has no purchases and does not use Microsoft Store commerce; Microsoft instructs apps that do not use Microsoft Commerce to check this declaration. |
 | Tested to meet accessibility guidelines | No / unchecked for this release | Automated UI checks exist, but a full Narrator, high-contrast, Magnifier and assistive-technology validation has not been completed. |
 | Pen and ink input | No / unchecked | The editor is pointer-based and does not declare a dedicated Windows Ink workflow. |
 | Generative AI features | No / unchecked | No generative AI feature is included. |
 | Game-related declarations | Not applicable | SnapEase is a desktop utility. |
 
-For install-location and backup declarations, retain the Partner Center defaults unless the current portal presents a specific requirement that applies to this package. Do not claim a capability that has not been tested.
+Keep both default-on declarations checked: customers can install to alternate or removable drives, and Windows can include app data in automatic OneDrive backups. These are Partner Center defaults; uncheck them only if you deliberately want to restrict those behaviors.
 
 ### System requirements
 
@@ -118,11 +118,10 @@ Do not add prices, promotional claims or competing product names.
 
 | Field | Value |
 |---|---|
-| Short title | SnapEase |
-| Sort title | SnapEase |
+| Short title | Leave blank; this is not an Xbox listing. |
+| Sort title | Leave blank unless you need an alternate spelling for search. |
 | Voice title | Leave blank; this is not an Xbox listing. |
 | Additional system requirements | Leave blank. |
-| Developed by | RPP_PL |
 | Additional license terms | Leave blank; the package includes the MIT license and third-party notices. |
 
 **Copyright and trademark text:**
@@ -213,7 +212,7 @@ The Partner Center account owner is notified automatically. Add the account's De
 - [ ] Confirm x64 architecture, Windows.Desktop target and package version.
 - [ ] Upload four current desktop PNG screenshots and captions.
 - [ ] Enter the privacy policy from PRIVACY-POLICY.md directly in Partner Center, or host it at a public URL first.
-- [ ] Replace the support-contact action item with a monitored address.
+- [ ] Consider adding a monitored support email or public support URL (recommended, but optional for a non-Xbox Windows app).
 - [ ] Complete the IARC age-rating questionnaire truthfully; do not guess a rating from this document.
 - [ ] Review the final listing preview before certification submission.
 - [ ] Keep publication on hold until you are ready to release.
