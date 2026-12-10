@@ -3,7 +3,7 @@ using System.Runtime.InteropServices;
 using System.Windows.Interop;
 using System.Windows.Input;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 internal readonly record struct CaptureHotkey(uint Key, uint Modifiers)
 {
