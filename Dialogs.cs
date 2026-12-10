@@ -4,7 +4,7 @@ using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 /// <summary>Modal windows that follow the app theme, replacing the stock Windows message box.</summary>
 internal static class Dialogs
