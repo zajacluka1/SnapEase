@@ -5,7 +5,7 @@ using System.IO;
 using System.Linq;
 using System.Windows.Media.Imaging;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 internal sealed record RecentItem(string Path, DateTime Time);
 
