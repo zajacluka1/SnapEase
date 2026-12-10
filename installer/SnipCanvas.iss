@@ -4,7 +4,7 @@
 #define AppVersion GetVersionNumbersString(ReleaseDir + "\SnapEase.exe")
 
 [Setup]
-AppId={{E6488497-589B-44F1-BBBC-F6A2E58193E8}
+AppId={{3A84F45E-4F83-4D26-AB6D-0A16B034D711}
 AppName=SnapEase
 AppVersion={#AppVersion}
 AppVerName=SnapEase {#AppVersion}
