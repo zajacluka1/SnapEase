@@ -9,7 +9,7 @@ using System.IO;
 using System.Threading.Tasks;
 using System.Threading;
 
-namespace SnipCanvas;
+namespace SnapEase;
 
 internal static class Capture
 {
