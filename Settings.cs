@@ -5,7 +5,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 
-namespace SnapEase;
+namespace SnipCanvas;
 
 internal sealed class CapturePreferences
 {
