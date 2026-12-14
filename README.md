@@ -90,7 +90,7 @@ Within SnapEase, **Ctrl+N** starts an area capture, **Ctrl+C** copies the image,
 
 ## Settings
 
-Open **Settings > Appearance** and choose **System**, **Dark** or **Light**. System, the default for new installations, follows your Windows app theme and changes with it; earlier explicit choices are kept. Changing the theme does not change screenshot colors. Settings also contains the capture shortcut, automatic clipboard copying, the screenshot save folder, whether recent screenshots are shown on the home screen, starting with Windows, and a **Quit SnapEase** button. Switches apply immediately. Use **Change...** beside the screenshot folder to change where new screenshots are saved; existing files are not moved.
+Open **Settings > Appearance** and choose **System**, **Dark** or **Light**. System, the default for new installations, follows your Windows app theme and changes with it; earlier explicit choices are kept. Changing the theme does not change screenshot colors. Settings also contains the capture shortcut, automatic clipboard copying, the screenshot save folder, whether recent screenshots are shown on the home screen, an **Always on top** option, starting with Windows, and a **Quit SnapEase** button. Switches apply immediately. Use **Change...** beside the screenshot folder to change where new screenshots are saved; existing files are not moved.
 
 ## Capture details
 
