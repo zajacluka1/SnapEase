@@ -11,6 +11,7 @@ internal sealed class CapturePreferences
 {
     public bool AutoCopy { get; set; } = true;
     public bool ShowRecents { get; set; } = true;
+    public bool AlwaysOnTop { get; set; }
     public CaptureHotkey Shortcut { get; set; } = CaptureHotkey.Default;
     public string SaveFolder { get; set; } = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyPictures), "SnapEase");
 }
@@ -151,6 +152,11 @@ internal sealed partial class MainWindow
         Row(appearance, "Theme", "System follows your Windows setting. Screenshot colors are never changed.", themeTrack);
 
         var system = Section("Windows");
+        Row(system, "Always on top", "Keep the SnapEase window above other windows.", Switch(preferences.AlwaysOnTop, on => {
+            bool before = preferences.AlwaysOnTop; preferences.AlwaysOnTop = on; Topmost = on;
+            if (!SavePreferences()) { preferences.AlwaysOnTop = before; Topmost = before; }
+            return preferences.AlwaysOnTop;
+        }, "Keep SnapEase above other windows"));
         var startup = Switch(startupEnabled, on => { SetStartup(on); return startupEnabled; }, "Start with Windows");
         if (!startupReadable) { startup.IsEnabled = false; startup.ToolTip = "Windows didn't allow SnapEase to read the startup setting."; }
         Row(system, "Start with Windows", "Open quietly in the system tray when you sign in.", startup);
