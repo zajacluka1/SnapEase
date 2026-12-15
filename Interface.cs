@@ -71,6 +71,7 @@ internal sealed partial class MainWindow
         Icon = Dialogs.AppIcon;
         WindowStartupLocation = WindowStartupLocation.CenterScreen; FontFamily = Theme.Font; FontSize = 13; UseLayoutRounding = true;
         themeMode = ReadThemeMode();
+        Topmost = preferences.AlwaysOnTop;
         Theme.Apply(ResolveDark());
         Resources.MergedDictionaries.Add(Theme.Palette);
         SetResourceReference(BackgroundProperty, "Page"); SetResourceReference(ForegroundProperty, "Ink");
