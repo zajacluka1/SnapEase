@@ -71,6 +71,7 @@ internal sealed partial class MainWindow : Window
     public MainWindow()
     {
         BuildInterface();
+        Topmost = preferences.AlwaysOnTop;
         RenderOptions.SetBitmapScalingMode(photo, BitmapScalingMode.HighQuality);
         canvas.Children.Add(photo);
         canvas.MouseLeftButtonDown += Begin; canvas.MouseMove += Move; canvas.MouseLeftButtonUp += End;
