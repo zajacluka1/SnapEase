@@ -7,7 +7,7 @@
   <Identity
     Name="RPPPL.SnapEase"
     Publisher="CN=F9AA80DF-AB03-4709-8318-6F94E72B1C0E"
-    Version="1.0.0.0" />
+    Version="1.0.2.0" />
   <Properties>
     <DisplayName>SnapEase</DisplayName>
     <PublisherDisplayName>RPP_PL</PublisherDisplayName>
