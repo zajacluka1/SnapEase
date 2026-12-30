@@ -136,7 +136,7 @@ internal sealed partial class MainWindow
                 if (!SavePreferences()) preferences.ShowRecents = before;
                 RefreshRecents(); return preferences.ShowRecents;
             }, "Show recent screenshots"));
-        Note("Every screenshot is saved to the folder above automatically. Edits are saved before your next capture or when you quit.");
+        Note("Every screenshot is saved to the folder above automatically. Edits are saved before your next capture.");
 
         var appearance = Section("Appearance");
         var themes = new StackPanel { Orientation = Orientation.Horizontal };
@@ -157,11 +157,7 @@ internal sealed partial class MainWindow
             if (!SavePreferences()) { preferences.AlwaysOnTop = before; Topmost = before; }
             return preferences.AlwaysOnTop;
         }, "Keep SnapEase above other windows"));
-        var startup = Switch(startupEnabled, on => { SetStartup(on); return startupEnabled; }, "Start with Windows");
-        if (!startupReadable) { startup.IsEnabled = false; startup.ToolTip = "Windows didn't allow SnapEase to read the startup setting."; }
-        Row(system, "Start with Windows", "Open quietly in the system tray when you sign in.", startup);
-        Row(system, "Quit SnapEase", "Closing the window keeps SnapEase in the tray so your shortcut keeps working. Quit to exit completely.",
-            Ui.Styled("Button", Ui.IconLabel("power", "Quit", out _, 16), Quit, "Save any edits and exit SnapEase", "Quit SnapEase"));
+        Row(system, "Start with Windows", "Always open quietly in the system tray when you sign in.", Switch(true, on => on, "Start with Windows"));
 
         var version = typeof(MainWindow).Assembly.GetName().Version;
         var about = Ui.Text($"SnapEase {version?.Major}.{version?.Minor}.{version?.Build}  ·  Screenshots are captured and edited on this computer. Nothing is uploaded.", 12, "Subtle", wrap: true);
